@@ -1,0 +1,99 @@
+/* ==================== Dark Theme ==================== */
+
+.root {
+    -fx-base: #2A363E;
+    -fx-background: #1E272C;
+    -fx-control-inner-background: #2A363E;
+}
+
+.label {
+    -fx-text-fill: #B0BEC5;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.button {
+    -fx-background-color: #009688;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+}
+.button:hover {
+    -fx-background-color: #00796B;
+}
+.button:pressed {
+    -fx-background-color: #004D40;
+}
+
+.toggle-button, .check-box {
+    -fx-text-fill: #B0BEC5;
+}
+.check-box .box {
+    -fx-background-color: #37474F;
+    -fx-border-color: #546E7A;
+    -fx-border-radius: 3;
+}
+.check-box:selected .box {
+    -fx-background-color: #009688;
+}
+.check-box:selected .mark {
+    -fx-background-color: white;
+
+.text-field, .text-area {
+    -fx-text-fill: #ECEFF1;
+    -fx-prompt-text-fill: #78909C;
+    -fx-background-color: -fx-control-inner-background;
+    -fx-border-color: #546E7A;
+    -fx-border-radius: 5;
+    -fx-background-insets: 0;
+}
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #009688;
+}
+
+.list-view {
+    -fx-background-color: #1E272C;
+    -fx-border-color: #37474F;
+}
+.list-cell {
+    -fx-padding: 10px;
+    -fx-background-color: #1E272C;
+    -fx-text-fill: #B0BEC5;
+}
+.list-cell:filled:hover {
+    -fx-background-color: #2A363E;
+}
+.list-cell:filled:selected {
+    -fx-background-color: #00796B;
+    -fx-text-fill: white;
+}
+.list-cell:filled:selected .label {
+    -fx-text-fill: white;
+}
+
+
+.date-picker .arrow-button {
+    -fx-background-color: #009688;
+    -fx-background-radius: 0 5 5 0;
+}
+
+.date-picker .arrow-button .arrow {
+    -fx-background-color: white;
+}
+
+.date-picker-popup {
+    -fx-background-color: #2A363E;
+    -fx-border-color: #546E7A;
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #263238;
+}
+
+.date-picker-popup .day-cell:hover, .date-picker-popup .month-cell:hover, .date-picker-popup .year-cell:hover {
+    -fx-background-color: #37474F;
+}
+
+.date-picker-popup .day-cell:selected, .date-picker-popup .month-cell:selected, .date-picker-popup .year-cell:selected {
+    -fx-background-color: #009688;
+    -fx-text-fill: white;
+}

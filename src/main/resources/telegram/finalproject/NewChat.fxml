@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="telegram.finalproject.NewChatController"
+      prefWidth="350" prefHeight="500" spacing="10" style="-fx-background-color: white;">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <TextField fx:id="searchField" promptText="Search users..."/>
+    <ListView fx:id="usersListView" VBox.vgrow="ALWAYS"/>
+</VBox>

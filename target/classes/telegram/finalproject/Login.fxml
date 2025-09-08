@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="450.0" prefWidth="650.0" style="-fx-background-color: #FFFFFF;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="telegram.finalproject.LoginController">
+    <children>
+        <AnchorPane layoutX="325.0" layoutY="8.0" prefHeight="490.0" prefWidth="400.0">
+            <children>
+                <Label alignment="CENTER" layoutX="-319.0" prefHeight="51.0" prefWidth="719.0" text="Log in">
+                    <font>
+                        <Font name="Verdana Bold" size="24.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="usernameTextField" alignment="CENTER" layoutX="-123.0" layoutY="74.0" prefHeight="42.0" prefWidth="326.0" promptText="Username">
+                    <font>
+                        <Font size="16.0" />
+                    </font>
+                </TextField>
+                <Button layoutX="-123.0" layoutY="299.0" mnemonicParsing="false" prefHeight="42.0" prefWidth="286.0" style="-fx-background-color: #FFFFFF;" text="Don't have an account?" textFill="#0d0d0d" />
+                <Hyperlink fx:id="signUpLink" layoutX="80.0" layoutY="308.0" onAction="#handleSignUpLink" text="Sign up here." />
+            <Hyperlink fx:id="CancelButtton" layoutX="-319.0" layoutY="-12.0" onAction="#handleCancelButton" prefHeight="51.0" prefWidth="96.0" text="Cancel">
+               <font>
+                  <Font name="Verdana" size="18.0" />
+               </font>
+            </Hyperlink>
+            </children>
+        </AnchorPane>
+        <PasswordField fx:id="passwordField" alignment="CENTER" layoutX="206.0" layoutY="144.0" prefHeight="42.0" prefWidth="326.0" promptText="Password">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </PasswordField>
+        <TextField fx:id="visiblePasswordField" alignment="CENTER" layoutX="206.0" layoutY="144.0" prefHeight="42.0" prefWidth="326.0" visible="false" />
+        <CheckBox fx:id="showPasswordCheckBox" layoutX="206.0" layoutY="204.0" mnemonicParsing="false" text="Show Password">
+            <font>
+                <Font size="11.0" />
+            </font>
+        </CheckBox>
+        <Button fx:id="loginButton" layoutX="206.0" layoutY="249.0" mnemonicParsing="false" onAction="#handleLoginButton" prefHeight="51.0" prefWidth="326.0" style="-fx-background-color: #00BFFF;" text="Log in" textFill="#faf6f6">
+            <font>
+                <Font name="System Bold" size="18.0" />
+            </font>
+        </Button>
+    </children>
+</AnchorPane>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="621.0" prefWidth="791.0" style="-fx-background-color: #FFFFFF;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="telegram.finalproject.MainChatController">
+    <children>
+
+        <AnchorPane prefHeight="621.0" prefWidth="791.0">
+            <children>
+                <AnchorPane prefHeight="622.0" prefWidth="305.0" style="-fx-background-color: #FFFFFF;">
+                    <children>
+                        <ImageView fx:id="ShowSlideBar" fitHeight="35.0" fitWidth="35.0" layoutX="14.0" layoutY="14.0" onMouseClicked="#toggleMenu" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                            <image><Image url="@../../pictures/line.png" /></image>
+                        </ImageView>
+                        <TextField fx:id="SearchboxTextField" layoutX="63.0" layoutY="17.0" prefHeight="26.0" prefWidth="215.0" promptText="Search" /><Button fx:id="newChatButton" layoutX="210.0" layoutY="17.0" onAction="#handleNewChatButton" text="New Chat" />
+                        <ListView fx:id="searchResultsListView" layoutY="62.0" prefHeight="562.0" prefWidth="306.0" visible="false" />
+
+                        <AnchorPane fx:id="chatListContainer" layoutY="62.0" prefHeight="562.0" prefWidth="306.0">
+                            <children>
+                                <Label fx:id="chatListPlaceholderLabel" layoutX="63.0" layoutY="10.0" text="Your chats will be here">
+                                    <font><Font name="Verdana" size="14.0" /></font>
+                                </Label>
+                                <Hyperlink fx:id="newContactLink" layoutX="87.0" layoutY="38.0" text="New contact">
+                                    <font><Font name="Verdana" size="14.0" /></font>
+                                </Hyperlink>
+                                <ListView fx:id="chatListView" prefHeight="562.0" prefWidth="306.0" visible="false" />
+                            </children>
+                        </AnchorPane>
+                    </children>
+                </AnchorPane>
+
+                <AnchorPane fx:id="MessageArea" layoutX="305.0" prefHeight="622.0" prefWidth="486.0">
+                    <children>
+                        <ImageView fitHeight="621.0" fitWidth="486.0" pickOnBounds="true">
+                            <image><Image url="@../../pictures/background.png" /></image>
+                        </ImageView>
+                    </children>
+                </AnchorPane>
+            </children>
+        </AnchorPane>
+
+        <Pane fx:id="overlayPane" onMouseClicked="#closeSlideBar" prefHeight="621.0" prefWidth="791.0" style="-fx-background-color: rgba(0, 0, 0, 0.5);" visible="false" />
+
+        <AnchorPane fx:id="SlideBar" onMouseClicked="#consumeClick" prefHeight="622.0" prefWidth="240.0" style="-fx-background-color: #FFFFFF;" visible="false">
+            <children>
+                <Circle fx:id="Profile1Circle" fill="#e1e1e1" layoutX="45.0" layoutY="50.0" radius="26.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.2" />
+                <Label fx:id="NameLabel" layoutX="25.0" layoutY="90.0" prefWidth="190.0" text="Full Name" wrapText="true" />
+                <Label fx:id="PhoneLabel" layoutX="20.0" layoutY="110.0" prefWidth="190.0" text="+1 123 456 7890" textFill="#888888" wrapText="true" />
+                <Line endX="140.0" layoutX="100.0" layoutY="140.0" startX="-100.0" stroke="#e0e0e0" AnchorPane.topAnchor="140.0" />
+
+                <Button layoutX="73.0" layoutY="150.0" mnemonicParsing="false" onAction="#handleMyProfileButton" style="-fx-background-color: transparent;" text="My Profile" AnchorPane.leftAnchor="73.0" AnchorPane.topAnchor="150.0">
+               <font>
+                  <Font name="Verdana" size="14.0" />
+               </font></Button>
+                <ImageView fitHeight="40.0" fitWidth="45.0" layoutX="25.0" layoutY="148.0" AnchorPane.topAnchor="144.0"><image><Image url="@../../pictures/MyAccount.png" /></image></ImageView>
+            <Line endX="100.0" startX="-100.0" stroke="#c7c4c4" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="185.0" />
+
+                <Button layoutX="73.0" layoutY="202.0" mnemonicParsing="false" onAction="#handleNewGroupButton" style="-fx-background-color: transparent;" text="New Group">
+               <font>
+                  <Font name="Verdana" size="14.0" />
+               </font></Button>
+                <ImageView fitHeight="35.0" fitWidth="30.0" layoutX="25.0" layoutY="200.0"><image><Image url="@../../pictures/Group.png" /></image></ImageView>
+
+                <Button layoutX="73.0" layoutY="242.0" mnemonicParsing="false" onAction="#handleNewChannelButton" style="-fx-background-color: transparent;" text="New Channel">
+               <font>
+                  <Font name="Verdana" size="14.0" />
+               </font></Button>
+                <ImageView fitHeight="35.0" fitWidth="40.0" layoutX="25.0" layoutY="240.0"><image><Image url="@../../pictures/Channel.png" /></image></ImageView>
+
+                <Button layoutX="73.0" layoutY="282.0" mnemonicParsing="false" onAction="#handleContactsButton" style="-fx-background-color: transparent;" text="Contacts">
+               <font>
+                  <Font name="Verdana" size="14.0" />
+               </font></Button>
+                <ImageView fitHeight="30.0" fitWidth="35.0" layoutX="25.0" layoutY="280.0"><image><Image url="@../../pictures/Contacts.png" /></image></ImageView>
+
+                <Button layoutX="73.0" layoutY="322.0" mnemonicParsing="false" onAction="#handleCallsButton" style="-fx-background-color: transparent;" text="Calls">
+               <font>
+                  <Font name="Verdana" size="14.0" />
+               </font></Button>
+                <ImageView fitHeight="30.0" fitWidth="35.0" layoutX="25.0" layoutY="320.0"><image><Image url="@../../pictures/Calls.png" /></image></ImageView>
+
+                <Button layoutX="73.0" layoutY="362.0" mnemonicParsing="false" onAction="#handleSavedMessageButton" style="-fx-background-color: transparent;" text="Saved Messages">
+               <font>
+                  <Font name="Verdana" size="14.0" />
+               </font></Button>
+                <ImageView fitHeight="30.0" fitWidth="35.0" layoutX="25.0" layoutY="360.0"><image><Image url="@../../pictures/Saved.png" /></image></ImageView>
+
+                <Button layoutX="73.0" layoutY="407.0" mnemonicParsing="false" onAction="#handleSettingsButton" style="-fx-background-color: transparent;" text="Settings">
+               <font>
+                  <Font name="Verdana" size="14.0" />
+               </font></Button>
+                <ImageView fitHeight="30.0" fitWidth="35.0" layoutX="25.0" layoutY="405.0"><image><Image url="@../../pictures/Settings.png" /></image></ImageView>
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>
